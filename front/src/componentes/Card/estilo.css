@@ -1,0 +1,6 @@
+.cards-container {
+  display: flex;
+  flex-wrap: wrap; /* Permitir que os cards quebrem para a próxima linha se necessário */
+  gap: 1%;
+  padding: 1%;
+}

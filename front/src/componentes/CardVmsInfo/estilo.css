@@ -1,0 +1,22 @@
+.color1{
+    background: #282828;
+    position: absolute;
+    width: 8.4vh;
+    height: 38%;
+    left: -5.1%;
+    top: 68%;
+}
+
+.color2{
+    background: #282828;
+    position: absolute;
+    width: 8.4vh;
+    height: 22%;
+    left: -5.1%;
+    top: 48%;
+}
+
+.custom-modal {
+    width: 90%; /* Exemplo de largura máxima personalizada */
+  
+  }

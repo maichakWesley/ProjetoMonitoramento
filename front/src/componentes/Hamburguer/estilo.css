@@ -1,0 +1,430 @@
+/* Para aparecer o efeito de mãozinha quando passa o mouse sobre o hamburger */
+.div1e {
+    background: #2f0f8e;
+}
+
+.menu.menuOpen .MovimentoX{
+    color: white;
+    position: absolute;
+    top: 2%;
+    z-index: 11;
+}
+
+.menu.menuClose .MovimentoX{
+    
+    position: absolute;
+    top: 2%;
+    z-index: 11;
+  
+}
+
+.HomeBackgroud {
+    margin-top: 100%;
+   
+    background-color: transparent;
+    /* Cor de fundo inicial */
+    transition: background-color 0.3s ease;
+    /* Transição suave para a mudança de cor */
+    z-index: 11;
+    /* Coloque um índice de pilha menor que a div do ícone do hamburguer */
+}
+
+.menu.menuOpen .HomeBackgroud{
+    margin-top: 50%;
+    background-color: transparent;
+    margin-left: -15%;
+    /* Cor de fundo inicial */
+    transition: background-color 0.3s ease;
+    /* Transição suave para a mudança de cor */
+    z-index: 11;
+    /* Coloque um índice de pilha menor que a div do ícone do hamburguer */
+}
+
+.HomeBackgroud:hover {
+    background-color: #585858;
+    /* Altera a cor de fundo quando o mouse passa por cima */
+}
+
+.menu.menuOpen .HomeBackgroud:hover {
+    background-color: #585858;
+    /* Altera a cor de fundo quando o mouse passa por cima */
+}
+
+.StanceBackgroud {
+    margin-top: 25%;
+    background-color: transparent;
+    /* Cor de fundo inicial */
+    transition: background-color 0.3s ease;
+    /* Transição suave para a mudança de cor */
+    z-index: 11;
+    /* Coloque um índice de pilha menor que a div do ícone do hamburguer */
+}
+
+.menu.menuOpen .StanceBackgroud{
+    margin-top: 9%;
+    background-color: transparent;
+    margin-left: -15%;
+    /* Cor de fundo inicial */
+    transition: background-color 0.3s ease;
+    /* Transição suave para a mudança de cor */
+    z-index: 11;
+    /* Coloque um índice de pilha menor que a div do ícone do hamburguer */
+}
+
+.StanceBackgroud:hover {
+    background-color: #585858;
+    /* Altera a cor de fundo quando o mouse passa por cima */
+}
+
+.menu.menuOpen .StanceBackgroud:hover {
+    background-color: #585858;
+    /* Altera a cor de fundo quando o mouse passa por cima */
+}
+
+.AlertBackgroud {
+    margin-top: 25%;
+    background-color: transparent;
+    /* Cor de fundo inicial */
+    transition: background-color 0.3s ease;
+    /* Transição suave para a mudança de cor */
+    z-index: 11;
+    /* Coloque um índice de pilha menor que a div do ícone do hamburguer */
+}
+
+.menu.menuOpen .AlertBackgroud {
+    margin-top: 9%;
+    background-color: transparent;
+    margin-left: -15%;
+    /* Cor de fundo inicial */
+    transition: background-color 0.3s ease;
+    /* Transição suave para a mudança de cor */
+    z-index: 11;
+    /* Coloque um índice de pilha menor que a div do ícone do hamburguer */
+}
+
+.AlertBackgroud:hover {
+    background-color: #585858;
+    /* Altera a cor de fundo quando o mouse passa por cima */
+}
+
+.menu.menuOpen .AlertBackgroud:hover {
+    background-color: #585858;
+    /* Altera a cor de fundo quando o mouse passa por cima */
+}
+
+.HistoryBackgroud{
+    margin-top: 25%;
+    background-color: transparent;
+    /* Cor de fundo inicial */
+    transition: background-color 0.3s ease;
+    /* Transição suave para a mudança de cor */
+    z-index: 11;
+    /* Coloque um índice de pilha menor que a div do ícone do hamburguer */
+}
+
+.menu.menuOpen .HistoryBackgroud{
+    margin-top: 9%;
+    background-color: transparent;
+    margin-left: -15%;
+    /* Cor de fundo inicial */
+    transition: background-color 0.3s ease;
+    /* Transição suave para a mudança de cor */
+    z-index: 11;
+    /* Coloque um índice de pilha menor que a div do ícone do hamburguer */
+}
+
+.HistoryBackgroud:hover {
+    background-color: #585858;
+    /* Altera a cor de fundo quando o mouse passa por cima */
+}
+
+.menu.menuOpen .HistoryBackgroud:hover {
+    background-color: #585858;
+    /* Altera a cor de fundo quando o mouse passa por cima */
+}
+
+/* Adicione o seguinte CSS no seu arquivo de estilo */
+.iconBackground {
+    position: absolute;
+    width: 8.3vh;
+    height: 35px;
+    top: 10px;
+    background-color: transparent;
+    /* Cor de fundo inicial */
+    transition: background-color 0.3s ease;
+    /* Transição suave para a mudança de cor */
+    z-index: 11;
+    /* Coloque um índice de pilha menor que a div do ícone do hamburguer */
+}
+
+.icon.iconActive .iconBackground {
+    position: absolute;
+    width:6vh;
+    height: 40px;
+    left: 6%;
+    top: 10px;
+    background-color: transparent;
+    /* Cor de fundo inicial */
+    transition: background-color 0.3s ease;
+    /* Transição suave para a mudança de cor */
+    z-index: 11;
+    /* Coloque um índice de pilha menor que a div do ícone do hamburguer */
+}
+
+
+
+.iconBackground:hover {
+    background-color: #585858;
+    /* Altera a cor de fundo quando o mouse passa por cima */
+}
+
+.icon.iconActive .iconBackground:hover {
+   
+    background-color: #585858;
+    /* Altera a cor de fundo quando o mouse passa por cima */
+}
+
+.icon {
+    cursor: pointer;
+
+
+}
+
+/* Criando o primeiro retângulo do hamburger */
+.hamburguer::before {
+    top: -10px;
+    content: '';
+    left: -0.1vh;
+    position: absolute;
+    width: 40px;
+    height: 3px;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: 0.5s;
+
+    z-index: 12;
+}
+
+
+
+/* Criando o segundo retângulo do hamburger */
+.hamburguer {
+    top: 25px;
+    position: absolute;
+    width: 30px;
+    height: 3px;
+    left: 2vh;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: 0.5s;
+    z-index: 12;
+}
+
+/* Criando o terceiro retângulo do hamburger */
+.hamburguer::after {
+    top: 10px;
+    content: '';
+    left: -0.1vh;
+    position: absolute;
+    width: 40px;
+    height: 3px;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: 0.5s;
+
+    z-index: 12;
+}
+
+/* Formatando e criando lista lateral */
+.list {
+    position: absolute;
+    left: 6vh;
+    padding: 60px 0 0;
+    color: black;
+    font-size: 1rem;
+    font-weight: 300;
+    top: 2%;
+}
+
+.list .listItems {
+    padding: 1vh;
+    list-style: none;
+}
+
+.list .listItems li {
+    margin: 2px 8px;
+    cursor: pointer;
+}
+
+/* Criando o efeito do hamburger */
+.icon.iconActive .hamburguer {
+    top: 20px;
+    left: 50px;
+    left: 1vh;
+    background: transparent;
+    box-shadow: 0 2px 5px transparent;
+}
+
+.icon.iconActive .hamburguer:after {
+    top: 10px;
+    left: 10vh;
+    background: #bfbed4;
+    transform: rotate(228deg);
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.icon.iconActive .hamburguer:before {
+    top: 10px;
+    left: 10vh;
+    background: #bfbed4;
+    transform: rotate(130deg);
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Quando o menu está aberto */
+.menu.menuOpen {
+    position: absolute;
+    width: 20vh;
+    height: 100vh;
+    background: #282828;
+    /* box-shadow: 10px 0px 69px 0px rgba(0, 0, 0, 0.59); */
+    transition: 0.5s;
+    z-index: 9;
+
+}
+
+/* Quando o menu está fechado */
+.menu.menuClose {
+    position: absolute;
+    width: 8.3vh;
+    height: 100vh;
+    background: #282828;
+    /* box-shadow: 10px 0px 69px 0px rgba(0, 0, 0, 0.59); */
+    transition: 0.5s;
+
+}
+
+.menu.menuClose .list {
+
+    color: transparent;
+}
+
+
+
+/* Posicionando cabeçalho */
+.header {
+
+    position: absolute;
+    left: 13.3vh;
+    width: 93.5%;
+    height: 10%;
+    z-index: 5;
+    box-shadow: 1px 0px 10px 0px rgba(0, 0, 0, 0.59);
+
+}
+
+.menu.menuClose .linksHome {
+
+    list-style: none;
+    color: transparent;
+    position: absolute;
+}
+
+.menu.menuClose .linksInstances {
+    position: absolute;
+    list-style: none;
+    color: transparent;
+}
+
+.menu.menuClose .linksAlerts {
+    position: absolute;
+    list-style: none;
+    color: transparent;
+}
+
+.menu.menuClose .linksHistory {
+    position: absolute;
+    list-style: none;
+    color: transparent;
+}
+
+.menu.menuOpen .linksHome{
+    position: absolute;
+    top: 10%;
+    left: 42%;
+    list-style: none;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 5%;
+    /* font-family: 'NomeDaFonteManuscrita', cursive; */
+    /* Substitua 'NomeDaSuaFonte' pela fonte desejada */
+
+    font-size: 20px;
+
+}
+
+.menu.menuOpen .linksInstances {
+    position: absolute;
+    top: 16.8%;
+    left: 42%;
+    list-style: none;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 5%;
+    /* font-family: 'NomeDaFonteManuscrita', cursive; */
+    /* Substitua 'NomeDaSuaFonte' pela fonte desejada */
+
+    font-size: 20px;
+
+}
+
+.menu.menuOpen .linksAlerts{
+    position: absolute;
+    top: 23.5%;
+    left: 42%;
+    list-style: none;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 5%;
+    /* font-family: 'NomeDaFonteManuscrita', cursive; */
+    /* Substitua 'NomeDaSuaFonte' pela fonte desejada */
+
+    font-size: 20px;
+
+}
+
+.menu.menuOpen .linksHistory{
+    position: absolute;
+    top: 30%;
+    left: 42%;
+    list-style: none;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 5%;
+    /* font-family: 'NomeDaFonteManuscrita', cursive; */
+    /* Substitua 'NomeDaSuaFonte' pela fonte desejada */
+
+    font-size: 20px;
+
+}
+
+.hedarName {
+
+    position: absolute;
+    top: 2%;
+    width: 25vh;
+    left: 40%;
+    background: transparent;
+
+
+}
+
+.divHedar {
+
+    height: 6vh;
+    /* background: #704170; */
+    background: white;
+    border-bottom: 1px solid black;
+    /* box-shadow: 10px 0px 69px 0px rgba(0, 0, 0, 0.59); */
+}

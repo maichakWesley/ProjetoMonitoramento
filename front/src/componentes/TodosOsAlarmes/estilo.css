@@ -1,0 +1,22 @@
+.Pesquisa {
+    margin-top: 1%;
+    position: absolute;
+    top: 4%;
+    width: 30%;
+    /* Defina a largura desejada */
+    left: 68%;
+}
+
+.cardInfoVms{
+
+    margin-top: 6%;
+    margin-bottom: 2%;
+    margin-left: 1%;
+
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem; /* Espaço entre os cards */
+}

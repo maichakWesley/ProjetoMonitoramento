@@ -1,0 +1,40 @@
+version: '3.9'
+services:
+    back: 
+      image: ProjetoMonitoramento/back:1.5
+      container_name: back
+      restart: always
+      networks:
+        - compose-bridge
+      tty: true
+
+    mongodb: 
+      image:  mongo:7.0.6
+      container_name: mongo
+      restart: always
+      networks:
+        - compose-bridge
+      ports:
+        - 27018:27017
+    
+    monitoramento:
+      image: ProjetoMonitoramento/api:1.7
+      container_name: api
+      restart: always
+      networks:
+        - compose-bridge
+      ports: 
+        - 301:300
+
+    frontend:
+      image: ProjetoMonitoramento/front:1.1
+      container_name: frontReact
+      restart: always
+      networks:
+        - compose-bridge
+      ports:
+        - 3001:3000
+
+networks:
+  compose-bridge:
+    driver: bridge

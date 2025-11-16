@@ -1,0 +1,23 @@
+.fundo {
+    background: linear-gradient(to bottom right, rgb(142, 46, 161), rgb(29, 27, 73), rgb(0, 0, 2)); /* Substitua 'violet' e 'blue' pelas cores desejadas */
+    height: 100vh; /* Define a altura para ocupar toda a altura da tela */
+   
+  }
+
+  .fundoX {
+    background: linear-gradient(to bottom right, rgb(142, 46, 161), rgb(29, 27, 73), rgb(0, 0, 2));
+    border-radius: 50%; /* Define um raio de borda de 50%, tornando a div circular */
+    width: 200px; /* Ajuste conforme necessário */
+    height: 200px; /* Ajuste conforme necessário */
+   position: relative;
+   left: 30%;
+   margin-top: 5%
+   
+  }
+  /* to top: De baixo para cima.
+to left: Da direita para a esquerda.
+to right: Da esquerda para a direita.
+to bottom left: Do canto superior direito para o canto inferior esquerdo.
+to bottom right: Do canto superior esquerdo para o canto inferior direito.
+to top left: Do canto inferior direito para o canto superior esquerdo.
+to top right: Do canto inferior esquerdo para o canto superior direito. */
